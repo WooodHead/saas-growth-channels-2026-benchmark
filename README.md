@@ -1,0 +1,43 @@
+# 2026 SaaS Growth Channels & Distribution Benchmark
+
+Verified **2026-12-25** distribution signal snapshot across **31,294 confirmed software products** (`26,430` with detected marketing signals), paired with a zero-dependency Python CLI that suggests a realistic channel mix based on entry price, target audience, and stage.
+
+- **Interactive pricing benchmark & free CSV sample:** https://audit.windtask.com/pricing-data
+- **Free 10-point SaaS landing page teardown:** https://audit.windtask.com/
+- **Companion benchmarks (MIT):** [Free LLM APIs & Low-Cost VPS](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) · [Indie SaaS Pricing & Need-Tags](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) · [Stripe vs MoR Payment Fees CLI](https://github.com/WooodHead/saas-payment-stack-benchmark-2026)
+
+## Observed Channel Adoption (2026-12-25)
+
+Full CSV: [`data/growth_channels_2026.csv`](data/growth_channels_2026.csv) (products commonly combine multiple channels).
+
+| Channel | Software Products | Share of 31,294 | Best Fit |
+| :--- | ---: | ---: | :--- |
+| Content Marketing & SEO | 18,257 | 58.34% | Compounding comparison & how-to demand |
+| Programmatic SEO | 13,060 | 41.73% | Integration, template & alternative pages |
+| Product-Led Self-Serve | 5,643 | 18.03% | Low-friction free tier or live demo |
+| Open Source & Dev Community | 5,316 | 16.99% | Developer tools, APIs & benchmark repos |
+| Affiliate & Creator Partnerships | 4,264 | 13.63% | Recurring SaaS with healthy LTV |
+| App & Extension Marketplaces | 4,219 | 13.48% | Chrome, Shopify, Slack & plugin ecosystems |
+| Direct B2B Sales | 4,109 | 13.13% | Higher-ticket tools (`$49+/mo`) & team plans |
+| Paid Acquisition | 3,699 | 11.82% | Validated funnels with proven payback |
+| Launch Sites & Directories | 2,166 | 6.92% | Early backlinks & seed feedback |
+
+## Key Takeaways
+
+- Organic search (**Content SEO + Programmatic SEO**) remains far more common than **Paid Ads** (58.34% vs. 11.82%) across live paying software products.
+- **Open-source utilities and public benchmarks** (16.99%) remain a strong developer-facing acquisition channel before spending on paid ads.
+- Most products run **1–3 complementary channels**, not all 9 at once.
+
+## Quickstart CLI (Python 3, Zero Dependencies)
+
+```bash
+python3 scripts/plan_channels.py --list
+python3 scripts/plan_channels.py --price 19 --audience dev --stage launch
+python3 scripts/plan_channels.py --price 79 --audience b2b --stage growth
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+*Tip: Benchmarking your lean hosting costs too? Compare verified free LLM tiers and low-cost VPS plans at [FreeStack](https://credits.windsail.link/).*
