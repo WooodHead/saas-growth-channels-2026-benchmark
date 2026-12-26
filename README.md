@@ -46,6 +46,17 @@ python3 scripts/plan_channels.py --price 79 --audience b2b --stage growth
 - [`saas-free-tier-and-trial-benchmark-2026`](https://github.com/WooodHead/saas-free-tier-and-trial-benchmark-2026) — 24-category free-tier, free-trial & quote-only benchmarks
 - [`chrome-extension-monetization-2026-benchmark`](https://github.com/WooodHead/chrome-extension-monetization-2026-benchmark) — 18-category Chrome extension IAP & 10k+ user rates (350,377 extensions)
 
+## Companion Interactive Cost Calculators & Verified Pricing Guides (2026)
+
+> **Disclosure:** Some guide and calculator links below include affiliate/partner links via `windseed.app` and `scrapemath.windseed.app`. If you sign up or subscribe through them, we may earn a referral fee or commission at no extra cost to you.
+
+- **Bot-free AI meeting notes (100% off 1st month partner offer):** [Granola vs Fireflies.ai vs Fathom (2026)](https://windseed.app/blog/granola-vs-fireflies-fathom-2026-ai-meeting-notes-pricing) · [Interactive Meeting Notes Calculator](https://scrapemath.windseed.app/meeting-math)
+- **Tracked pitch decks & virtual data rooms (20% off 1st 3 months):** [Papermark vs Notion vs FuseBase (2026)](https://windseed.app/blog/papermark-vs-notion-fusebase-2026-data-room-pricing) · [Data Room Cost Calculator](https://scrapemath.windseed.app/dataroom-math)
+- **Multi-location local SEO:** [Synup vs BrightLocal (2026)](https://windseed.app/blog/synup-vs-brightlocal-2026-local-seo-pricing) · [Local SEO Calculator](https://scrapemath.windseed.app/local-seo-math)
+- **AI search visibility tracking:** [Promptwatch Pricing vs Manual Audits (2026)](https://windseed.app/blog/promptwatch-pricing-vs-manual-ai-tracking-2026)
+- **AI formulas inside Google Sheets & Excel:** [Numerous.ai Pricing vs DIY OpenAI Script (2026)](https://windseed.app/blog/numerous-ai-pricing-vs-openai-api-sheets-2026)
+- **All interactive calculators & datasets:** [ScrapeMath](https://scrapemath.windseed.app) · [AffLedger (157 SaaS partner programs, 61 comparisons)](https://affledger.windseed.app)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
