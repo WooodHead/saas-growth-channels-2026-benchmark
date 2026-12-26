@@ -2,7 +2,8 @@
 
 Verified **2026-12-25** distribution signal snapshot across **31,294 confirmed software products** (`26,430` with detected marketing signals), paired with a zero-dependency Python CLI that suggests a realistic channel mix based on entry price, target audience, and stage.
 
-- **Interactive pricing benchmark & free CSV sample:** https://audit.windtask.com/pricing-data
+- **Interactive top 50 launch directories filter:** https://audit.windtask.com/directories
+- **Interactive pricing benchmark & $20 custom niche pack:** https://audit.windtask.com/pricing-data
 - **Free 10-point SaaS landing page teardown:** https://audit.windtask.com/
 - **Companion benchmarks (MIT):** [Free LLM APIs & Low-Cost VPS](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) · [Indie SaaS Pricing & Need-Tags](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) · [Stripe vs MoR Payment Fees CLI](https://github.com/WooodHead/saas-payment-stack-benchmark-2026)
 
