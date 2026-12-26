@@ -60,6 +60,7 @@ def main() -> int:
         print(f"    Why: {c['best_fit']}")
     print("-" * 78)
     print("Benchmark & sample CSV: https://audit.windtask.com/pricing-data")
+    print("Top 50 directories & $20 custom pack: https://audit.windtask.com/directories")
     print("Free homepage teardown: https://audit.windtask.com/")
     return 0
 
