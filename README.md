@@ -36,8 +36,17 @@ python3 scripts/plan_channels.py --price 19 --audience dev --stage launch
 python3 scripts/plan_channels.py --price 79 --audience b2b --stage growth
 ```
 
+## Companion Open Benchmarks (MIT)
+
+- [`saas-launch-directories-and-backlinks-2026`](https://github.com/WooodHead/saas-launch-directories-and-backlinks-2026) — Top 50 launch directories & referring domains across 31,663 commercial products
+- [`free-llm-api-and-vps-2026-benchmark`](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) — Free LLM API tiers & monthly VPS deployment scenarios
+- [`indie-saas-pricing-benchmark-2026`](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) — SaaS pricing percentiles & 12 functional need-tag groups
+- [`saas-payment-stack-benchmark-2026`](https://github.com/WooodHead/saas-payment-stack-benchmark-2026) — Payment processor adoption & Stripe vs MoR fee calculator
+- [`saas-free-tier-and-trial-benchmark-2026`](https://github.com/WooodHead/saas-free-tier-and-trial-benchmark-2026) — 24-category free-tier, free-trial & quote-only benchmarks
+- [`chrome-extension-monetization-2026-benchmark`](https://github.com/WooodHead/chrome-extension-monetization-2026-benchmark) — 18-category Chrome extension IAP & 10k+ user rates (350,377 extensions)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
 
-*Tip: Benchmarking your lean hosting costs too? Compare verified free LLM tiers and low-cost VPS plans at [FreeStack](https://credits.windsail.link/).*
+*Tip: Benchmarking your lean hosting costs too? Compare verified free LLM tiers and low-cost VPS plans at [FreeStack](https://credits.windsail.link/), or check your landing page score at [TeardownDesk](https://audit.windtask.com/pricing-data).*
