@@ -65,5 +65,13 @@ MIT — see [LICENSE](LICENSE).
 
 ## Live Data APIs & Remote MCP
 
+- **MarketScope Remote MCP (10 free calls/day, no key)**: `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 31.6k commercial SaaS pricing pages, 259k digital products & app stores ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing))
 - **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
-- **Bulk Pay-Per-Event API (Apify Store)**: [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence)
+- **Bulk Pay-Per-Event API (Apify Store)**: [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence) · [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
+- **Instant Audit Pack & Databases (Dodo Payments)**: [Free SPF/DKIM/DMARC Check + 165-Check SEO & Email Audit Pack ($29)](https://audit.windtask.com/email-deliverability) · [500 Paid Micro-SaaS Database ($9)](https://windseed.app/niche-database?from=growth-channels-benchmark)
+
+> **Partner Disclosure:** Links below use tracked referral redirects on `windseed.app/go/`. We may earn a commission if you upgrade, at no extra cost to you.
+
+- [Promptwatch — AI search visibility tracking](https://windseed.app/go/promptwatch?from=growth-channels-benchmark&surface=github&placement=readme) — monitor brand citations inside ChatGPT, Perplexity, and AI Overviews.
+- [SEOBot — Automated SEO articles](https://windseed.app/go/seobot?from=growth-channels-benchmark&surface=github&placement=readme) — publish long-tail organic content to scale search acquisition.
+- [LowFruits — Low-competition keyword finder](https://windseed.app/go/lowfruits?from=growth-channels-benchmark&surface=github&placement=readme) — uncover weak-SERP search queries new domains can rank for faster.
